@@ -1,7 +1,6 @@
 "use strict";
 
-// Проверяем целое неотрицательное число и переводим его в BigInt.
-// BigInt нужен, чтобы большие целые числа не округлялись.
+// Проверяем целое неотрицательное число.
 function nonNegativeInteger(value) {
     if (typeof value === "number" && !Number.isSafeInteger(value)) {
         throw new Error("Введите целое число. Большие числа передавайте строкой.");
@@ -15,7 +14,7 @@ function nonNegativeInteger(value) {
     return BigInt(text);
 }
 
-// 1. Возведение в степень без Math.pow и оператора **.
+// 1. Возведение в степень.
 function pow(x, n) {
     if (typeof x !== "number" || !Number.isFinite(x)) {
         throw new Error("Введите конечное число в основание степени.");
@@ -63,7 +62,6 @@ function minDigit(x) {
     x = nonNegativeInteger(x);
     let minimum = 9n;
 
-    // do...while выполняется хотя бы один раз, даже если x равен 0.
     do {
         let digit = x % 10n;
         if (digit < minimum) {
