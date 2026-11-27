@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Основы JavaScript — лабораторная № 6</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="functions.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <header>
+            <p class="eyebrow">Лабораторная работа № 6</p>
+            <h1>Основы JavaScript</h1>
+            <p class="intro">Пять задач с числами. Введите значения и нажмите «Рассчитать».</p>
+        </header>
+
+        <div class="tasks">
+
+            <!-- 1. Возведение в степень -->
+            <section>
+                <h2>Возведение в степень</h2>
+                <form id="power-form">
+                    <div class="fields">
+                        <label>Основание x
+                            <input id="power-x" name="x" type="number" step="any" value="2" required>
+                        </label>
+                        <label>Натуральная степень n
+                            <input id="power-n" name="n" type="text" inputmode="numeric" pattern="[0-9]*[1-9][0-9]*" value="10" required>
+                        </label>
+                    </div>
+                    <button type="submit">Рассчитать</button>
+                    <output id="power-result" aria-live="polite"></output>
+                </form>
+            </section>
+
+            <section>
+                <h2>Наибольший общий делитель</h2>
+                <form id="gcd-form">
+                    <div class="fields">
+                        <label>Целое неотрицательное число a
+                            <input id="gcd-a" name="a" type="text" inputmode="numeric" pattern="[0-9]+" value="48" required>
+                        </label>
+                        <label>Целое неотрицательное число b
+                            <input id="gcd-b" name="b" type="text" inputmode="numeric" pattern="[0-9]+" value="18" required>
+                        </label>
+                    </div>
+                    <p class="hint">Для пары (0, 0) принимаем результат 0.</p>
+                    <button type="submit">Рассчитать</button>
+                    <output id="gcd-result" aria-live="polite"></output>
+                </form>
+            </section>
+
+            <section>
+                <h2>Наименьшая цифра</h2>
+                <form id="digit-form">
+                    <label>Целое неотрицательное число x
+                        <input id="digit-x" name="x" type="text" inputmode="numeric" pattern="[0-9]+" value="5832" required>
+                    </label>
+                    <button type="submit">Рассчитать</button>
+                    <output id="digit-result" aria-live="polite"></output>
+                </form>
+            </section>
+
+            <section>
+                <h2>Склонение слова «запись»</h2>
+                <form id="plural-form">
+                    <label>Количество записей n
+                        <input id="plural-n" name="n" type="text" inputmode="numeric" pattern="[0-9]+" value="21" required>
+                    </label>
+                    <button type="submit">Рассчитать</button>
+                    <output id="plural-result" aria-live="polite"></output>
+                </form>
+            </section>
+
+            <section class="fibonacci">
+                <h2>Числа Фибоначчи</h2>
+                <form id="fibonacci-form">
+                    <label>Номер n от 0 до 1000
+                        <input id="fibonacci-n" name="n" type="number" min="0" max="1000" step="1" value="10" required>
+                    </label>
+                    <p class="hint">Нумерация начинается с F(0) = 0 и F(1) = 1.</p>
+                    <button type="submit">Рассчитать</button>
+                    <output id="fibonacci-result" aria-live="polite"></output>
+                </form>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
